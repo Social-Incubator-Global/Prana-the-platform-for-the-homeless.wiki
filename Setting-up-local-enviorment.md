@@ -4,6 +4,8 @@
 
 - Create a new database.
 
+- Import the database from 'Code/imports/Databases/[latest bkup]'
+
 - Copy 'Code/phpinclude/.connect.example.php' as 'Code/phpinclude/connect.php'.
 **Don't delete .connect.example.php**
 
